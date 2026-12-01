@@ -1,99 +1,79 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>تقرير عن التخزين السحابي</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cloud Computing - Final Task</title>
+<style>
+body{font-family:Arial; margin:0; background:#f4f8fb; color:#222; line-height:1.8}
+.header{background:#0077cc; color:white; padding:30px; text-align:center}
+.container{max-width:900px; margin:20px auto; padding:0 15px}
+h2{color:#0077cc; border-bottom:2px solid #00d0ff; padding-bottom:5px}
+img{width:100%; max-width:600px; display:block; margin:20px auto; border-radius:15px}
+table{width:100%; border-collapse:collapse; margin-top:10px}
+th,td{border:1px solid #ccc; padding:12px; text-align:center}
+th{background:#0077cc; color:white}
+ul{background:#eef7ff; padding:20px 40px; border-radius:10px}
+a{color:#0077cc}
+button{background:#ffcc00; border:none; padding:10px 20px; border-radius:20px; font-weight:bold; cursor:pointer; margin:5px}
+.hidden{display:none}
+body.dark{background:#1a1a1a; color:white}
+body.dark .container, body.dark ul{background:#2b2b2b; color:white}
+footer{background:#0077cc; color:white; text-align:center; padding:15px; margin-top:20px}
+</style>
 </head>
 <body>
 
-    <!-- عنوان التقرير -->
-    <h1>تقرير بحثي: التخزين السحابي (Cloud Storage)</h1>
+<div class="header">
+<h1>Cloud Computing</h1>
+<p>How Cloud Technology Changed Our Life</p>
+<button onclick="welcome()">Click for Welcome 👋</button>
+<p id="msg"></p>
+<button onclick="changeColor()">🌙 Dark Mode</button>
+</div>
 
-    <!-- بيانات الطالبة -->
-    <p><strong>اسم الطالبة:</strong> آلاء محمد عوض</p>
-    <p><strong>الرقم الجامعي:</strong> 2502670</p>
+<div class="container">
+<h2>Introduction</h2>
+<p>Cloud Computing is a technology that allows us to store data and use programs on the internet instead of on our computers. It helps companies save money and work faster.</p>
 
-    <hr>
+<img src="cloud.jpg.jpg" alt="Cloud Computing">
 
-    <!-- 1. المقدمة -->
-    <h2>1. المقدمة</h2>
-    <p>
-        يُعد <strong>التخزين السحابي</strong> من أهم التقنيات الحديثة في عالم تقنية المعلومات، حيث يتيح للمستخدمين والمؤسسات حفظ البيانات والملفات عبر الإنترنت بدلاً من الاعتماد الكلي على وسائط التخزين المحلية مثل الأقراص الصلبة. يسهم التخزين السحابي في <b>تسهيل الوصول إلى البيانات</b> من أي مكان وفي أي وقت باستخدام مختلف الأجهزة الذكية.
-    </p>
+<h2>Importance of Cloud Computing</h2>
+<ul>
+<li>Save money and time</li>
+<li>Access data from anywhere</li>
+<li>High security and backup</li>
+<li>Easy to share and work as a team</li>
+</ul>
 
-    <!-- صورة تعبيرية عن التخزين السحابي -->
-     
-`<img src="cloud.jpg.jpg" alt="صورة توضيحية لفهم التخزين السحابي" width="500">`صورة توضيحية لفهوم التخزين السحابي" width="500">
+<button onclick="showHide()">Show / Hide Table</button>
 
-    <!-- 2. عرض الموضوع -->
-    <h2>2. عرض الموضوع</h2>
+<div id="myTable">
+<h2>Types of Cloud Computing</h2>
+<table>
+<tr><th>Type</th><th>Example</th></tr>
+<tr><td>Public Cloud</td><td>Google Drive</td></tr>
+<tr><td>Private Cloud</td><td>Company Servers</td></tr>
+<tr><td>Hybrid Cloud</td><td>Mix of both</td></tr>
+</table>
+</div>
 
-    <h3>مميزات التخزين السحابي</h3>
-    <p>
-        تمتاز خدمات التخزين السحابي بعدة خصائص تجعلها الخيار الأفضل للأفراد والشركات، ومن أبرزها:
-    </p>
-    <ul>
-        <li><strong>الوصول العالمي:</strong> إمكانية فتح الملفات والتعديل عليها من أي مكان يتوفر فيه اتصال بالإنترنت.</li>
-        <li><strong>النسخ الاحتياطي والأمان:</strong> حماية البيانات من الفقدان أو التلف الناتج عن عطل الأجهزة المحلية.</li>
-        <li><strong>المشاركة والتعاون:</strong> سهولة مشاركة الملفات مع الآخرين والعمل عليها في نفس الوقت.</li>
-    </ul>
+<h2>Conclusion</h2>
+<p>Cloud Computing is the future of technology. It makes our life easier, faster and more connected.</p>
+</div>
 
-    <h3>مقارنة بين أشهر خدمات التخزين السحابي</h3>
-    <p>يلخص الجدول التالي أبرز الفروقات بين الخدمات السحابية الأكثر استخداماً:</p>
+<footer>Final Task - Dr. Maha Zaghlol</footer>
 
-    <!-- جدول مقارنة -->
-    <table border="1" cellpadding="8" cellspacing="0">
-        <thead>
-            <tr>
-                <th>اسم الخدمة</th>
-                <th>الشركة المزودة</th>
-                <th>المساحة المجانية</th>
-                <th>أبرز الميزات</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Google Drive</td>
-                <td>Google</td>
-                <td>15 جيجابايت</td>
-                <td>تكامل ممتاز مع أدوات جوجل المكتبية</td>
-            </tr>
-            <tr>
-                <td>OneDrive</td>
-                <td>Microsoft</td>
-                <td>5 جيجابايت</td>
-                <td>توافق تام مع تطبيقات Microsoft Office</td>
-            </tr>
-            <tr>
-                <td>Dropbox</td>
-                <td>Dropbox Inc.</td>
-                <td>2 جيجابايت</td>
-                <td>سرعة عالية في مزامنة الملفات وحفظ التغييرات</td>
-            </tr>
-        </tbody>
-    </table>
-
-    <!-- 3. المراجع -->
-    <h2>3. المراجع والمصادر</h2>
-    <p>تم الاعتماد على المصادر التالية في إعداد هذا التقرير:</p>
-    <ul>
-        <li>
-            <a href="https://ar.wikipedia.org/wiki/%D8%AA%D8%AE%D8%B2%D9%8A%D9%86_%D8%B3%D8%AD%D8%A7%D8%A8%D9%8A" target="_blank">
-                ويكيبيديا - مقال عن التخزين السحابي
-            </a>
-        </li>
-        <li>
-            <a href="https://www.microsoft.com/ar-ww/microsoft-365/onedrive/online-cloud-storage" target="_blank">
-                موقع مايكروسوفت الرسمي - خدمات OneDrive
-            </a>
-        </li>
-        <li>
-            <a href="https://www.google.com/intl/ar/drive/" target="_blank">
-                موقع جوجل الرسمي - خدمة Google Drive
-            </a>
-        </li>
-    </ul>
-
+<script>
+function welcome(){
+document.getElementById("msg").innerHTML = "Welcome to my website about Cloud Computing ☁️✨";
+}
+function changeColor(){
+document.body.classList.toggle("dark");
+}
+function showHide(){
+document.getElementById("myTable").classList.toggle("hidden");
+}
+</script>
 </body>
 </html>
